@@ -1,0 +1,16 @@
+project_id = "xqsauthftomlqahwvpme"
+
+[functions.generate-case-study]
+verify_jwt = true
+
+[functions.create-lygos-payment]
+verify_jwt = true
+
+[functions.lygos-webhook]
+verify_jwt = false
+
+[functions.send-email-notification]
+verify_jwt = true
+
+[functions.check-expiring-subscriptions]
+verify_jwt = false
